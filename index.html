@@ -1,269 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hamburger</title>
+    <meta name="theme-color" content="#191511">
+    <meta name="description" content="Hambúrgueres artesanais feitos na hora. Conheça o cardápio da Hamburgaria e peça o seu.">
+    <title>Hamburgaria — sabor feito na brasa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./css/output.css">
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" /> 
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
-    <header class="w-full h-[420px] bg-zinc-900 bg-home">
-        <div class="w-full h-full flex flex-col justify-center items-center">
-            <img src="./assets/hamb-1.png" alt="logo" 
-            class=" w-32 h-32 rounded-full  shadow-lg hover:scale-125   duration-200">
-            <h1 class="text-3xl mt-4 mb-2 font-bold text-white">Hamburgaria</h1>
-        <span class="text-white font-medium">Rua da Dira, Zango-4</span>
-        
-        <div class="span-item bg-green-600 px-4 py-1 rounded-lg mt-5" id="data-span">
-        <span class="text-white font-medium">Seg à Dom - 8h as 22h</span>
+    <header class="hero" id="inicio">
+        <nav class="site-nav" aria-label="Navegação principal">
+            <a class="brand" href="#inicio" aria-label="Hamburgaria, início">
+                <span class="brand-mark"><i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i></span>
+                <span>HAMBUR<em>GARIA</em></span>
+            </a>
+            <div class="nav-links">
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Nossa casa</a>
+                <a href="#contato">Contato</a>
+            </div>
+            <a class="nav-order" href="#cardapio">Peça agora <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </nav>
+
+        <div class="hero-content">
+            <p class="eyebrow"><span></span> BURGERS ARTESANAIS, FEITOS NA HORA</p>
+            <h1>O sabor que<br>acende <em>a vontade.</em></h1>
+            <p class="hero-copy">Ingredientes de verdade, pão fresquinho e aquela combinação que faz cada mordida valer a pena.</p>
+            <div class="hero-actions">
+                <a class="button button-primary" href="#cardapio">Explorar cardápio <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+                <span class="hero-note"><i class="fa-regular fa-clock" aria-hidden="true"></i> Todos os dias, das 8h às 22h</span>
+            </div>
         </div>
 
+        <div class="hero-stamp" aria-label="Feito com ingredientes frescos">
+            <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+            <span>FEITO COM<br><strong>INGREDIENTES<br>FRESCOS</strong></span>
         </div>
+        <a class="scroll-cue" href="#cardapio"><span>DESCUBRA</span><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
     </header>
 
-    <h2 class="text-2xl md:text-3xl  font-bold text-center mt-9 mb-6">Conheça o nosso Menu</h2>
+    <main>
+        <section class="intro-strip" aria-label="Diferenciais da Hamburgaria">
+            <div><i class="fa-solid fa-fire-burner" aria-hidden="true"></i><span>Grelhados na hora</span></div>
+            <span class="strip-divider" aria-hidden="true"></span>
+            <div><i class="fa-solid fa-leaf" aria-hidden="true"></i><span>Ingredientes frescos</span></div>
+            <span class="strip-divider" aria-hidden="true"></span>
+            <div><i class="fa-solid fa-heart" aria-hidden="true"></i><span>Feitos com carinho</span></div>
+        </section>
 
-    <div id="menu">
-
-        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-7 md:gap-10  mx-auto max-w-7xl">
-
-            <div class="flex gap-2">
-                <img src="./assets/hamb-1.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
-
+        <section class="menu-section section-wrap" id="cardapio">
+            <div class="section-heading">
                 <div>
-                    <p class="font-bold mt-3">Hambuger Salad</p>
-                    <p class="text-sm">Pão levinho de fermentação natural de trigou. burger 160kg, queijo preto e maionese 
-                    de casa.</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 35.90</p>
-                        <button class="bg-gray-900  px-5 rounded add-to-card-btn"
-                        data-name="Hambuger salad" data-price="18.90" 
-                        >
-                            <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
+                    <p class="eyebrow eyebrow-dark"><span></span> ESCOLHA O SEU FAVORITO</p>
+                    <h2>Cardápio <em>da casa</em></h2>
+                    <p class="section-description">Clássicos irresistíveis e combinações especiais, preparados para matar a sua fome.</p>
+                </div>
+                <div class="open-status" id="data-span" aria-live="polite">
+                    <span class="status-dot"></span>
+                    <span id="status-text">Verificando horário...</span>
                 </div>
             </div>
 
-            <div class="flex gap-2">
-                <img src="./assets/hamb-2.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
+            <div class="menu-category">
+                <div class="category-heading">
+                    <h3><span>01</span> Nossos burgers</h3>
+                    <p>Todos acompanham o molho especial da casa.</p>
+                </div>
 
-                <div>
-                    <p class="font-bold mt-3">Hambuger Duplo</p>
-                    <p class="text-sm">Pão levinho de fermentação natural de trigou. burger 160kg, queijo preto e maionese 
-                    de casa.</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 32.90</p>
-                        <button class="bg-gray-900  px-5 rounded add-to-card-btn"
-                        data-name="Hambuger Duplo" data-price="32.90" 
-                        >
-                           <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
+                <div class="product-grid">
+                    <article class="product-card">
+                        <div class="product-image"><img src="./assets/hamb-1.png" alt="Hambúrguer Salad com alface e tomate" loading="lazy"><span class="product-tag">Queridinho</span></div>
+                        <div class="product-info"><h4>Burger Salad</h4><p>Carne artesanal, queijo, alface crocante, tomate e maionese da casa.</p><div class="product-bottom"><strong>R$ 35,90</strong><button class="add-to-card-btn" data-name="Burger Salad" data-price="35.90" aria-label="Adicionar Burger Salad ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button></div></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="./assets/hamb-2.png" alt="Hambúrguer duplo artesanal" loading="lazy"><span class="product-tag">Bem servido</span></div>
+                        <div class="product-info"><h4>Burger Duplo</h4><p>Dois burgers suculentos, queijo derretido e molho especial no pão macio.</p><div class="product-bottom"><strong>R$ 32,90</strong><button class="add-to-card-btn" data-name="Burger Duplo" data-price="32.90" aria-label="Adicionar Burger Duplo ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button></div></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="./assets/hamb-3.png" alt="Hambúrguer smash com queijo" loading="lazy"></div>
+                        <div class="product-info"><h4>Burger Smash</h4><p>Carne prensada na chapa, bordas crocantes, queijo e molho da casa.</p><div class="product-bottom"><strong>R$ 18,90</strong><button class="add-to-card-btn" data-name="Burger Smash" data-price="18.90" aria-label="Adicionar Burger Smash ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button></div></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="./assets/hamb-4.png" alt="Hambúrguer simples artesanal" loading="lazy"></div>
+                        <div class="product-info"><h4>Burger Clássico</h4><p>O clássico que nunca falha: burger artesanal, queijo e nosso molho.</p><div class="product-bottom"><strong>R$ 20,90</strong><button class="add-to-card-btn" data-name="Burger Clássico" data-price="20.90" aria-label="Adicionar Burger Clássico ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button></div></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="./assets/hamb-5.png" alt="Hambúrguer especial da casa" loading="lazy"><span class="product-tag">Especial</span></div>
+                        <div class="product-info"><h4>Burger Quintal</h4><p>Uma combinação especial da casa, com queijo, frescor e muito sabor.</p><div class="product-bottom"><strong>R$ 30,90</strong><button class="add-to-card-btn" data-name="Burger Quintal" data-price="30.90" aria-label="Adicionar Burger Quintal ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button></div></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="./assets/hamb-6.png" alt="Hambúrguer especial da casa" loading="lazy"></div>
+                        <div class="product-info"><h4>Burger da Casa</h4><p>Carne artesanal, queijo bem derretido e o toque inconfundível da casa.</p><div class="product-bottom"><strong>R$ 20,90</strong><button class="add-to-card-btn" data-name="Burger da Casa" data-price="20.90" aria-label="Adicionar Burger da Casa ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button></div></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="./assets/hamb-7.png" alt="Hambúrguer com queijo e molhos" loading="lazy"><span class="product-tag">Explosão de sabor</span></div>
+                        <div class="product-info"><h4>Burger Tudo</h4><p>Caprichado nos acompanhamentos e servido com todos os nossos molhos.</p><div class="product-bottom"><strong>R$ 40,90</strong><button class="add-to-card-btn" data-name="Burger Tudo" data-price="40.90" aria-label="Adicionar Burger Tudo ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button></div></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="./assets/hamb-8.png" alt="Hambúrguer vegano artesanal" loading="lazy"><span class="product-tag">Sem carne</span></div>
+                        <div class="product-info"><h4>Burger Veggie</h4><p>Uma opção sem carne, cheia de sabor e feita para todo mundo aproveitar.</p><div class="product-bottom"><strong>R$ 20,90</strong><button class="add-to-card-btn" data-name="Burger Veggie" data-price="20.90" aria-label="Adicionar Burger Veggie ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button></div></div>
+                    </article>
                 </div>
             </div>
 
-            <div class="flex gap-2">
-                <img src="./assets/hamb-3.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
-
-                <div>
-                    <p class="font-bold mt-3">Hambuger Smash</p>
-                    <p class="text-sm">Pão levinho de fermentação natural de trigou. burger 160kg, queijo preto e maionese 
-                    de casa.</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 18.90</p>
-                        <button class="bg-gray-900  px-5 rounded add-to-card-btn"
-                        data-name="Hambuger Smash" data-price="18.90" 
-                        >
-                            <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
+            <div class="menu-category drinks-category">
+                <div class="category-heading">
+                    <h3><span>02</span> Para acompanhar</h3>
+                    <p>Geladinhas e prontas para completar o pedido.</p>
+                </div>
+                <div class="drink-grid">
+                    <article class="drink-card">
+                        <img src="./assets/refri-1.png" alt="Refrigerante Coca-Cola" loading="lazy">
+                        <div class="drink-info"><h4>Coca-Cola</h4><p>Lata gelada</p><strong>R$ 10,90</strong></div>
+                        <button class="add-to-card-btn" data-name="Coca-Cola" data-price="10.90" aria-label="Adicionar Coca-Cola ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                    </article>
+                    <article class="drink-card">
+                        <img src="./assets/refri-2.png" alt="Refrigerante Guaraná" loading="lazy">
+                        <div class="drink-info"><h4>Guaraná</h4><p>Lata gelada</p><strong>R$ 10,90</strong></div>
+                        <button class="add-to-card-btn" data-name="Guaraná" data-price="10.90" aria-label="Adicionar Guaraná ao carrinho"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <div class="flex gap-2">
-                <img src="./assets/hamb-4.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
-
-                <div>
-                    <p class="font-bold mt-3">Hambuger Simples</p>
-                    <p class="text-sm">Pão levinho de fermentação natural de trigou. burger 160kg, queijo preto e maionese 
-                    de casa.</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 20.90</p>
-                        <button class="bg-gray-900  px-5 rounded add-to-card-btn"
-                        data-name="Hambuger Simples" data-price="32.90" 
-                        >
-                            <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
-                </div>
+        <section class="about-section" id="sobre">
+            <div class="about-image"><img src="./assets/hamb-1.png" alt="Burger artesanal preparado na Hamburgaria" loading="lazy"><span class="about-image-note">SABOR DE VERDADE,<br>SEM ATALHOS.</span></div>
+            <div class="about-copy">
+                <p class="eyebrow"><span></span> UM POUCO SOBRE NÓS</p>
+                <h2>Mais que um burger.<br><em>Um bom momento.</em></h2>
+                <p>Acreditamos que comida boa começa com ingredientes escolhidos com cuidado e termina com todo mundo à mesa querendo mais. Na Hamburgaria, cada pedido é preparado na hora, com capricho e aquele sabor caseiro que transforma qualquer dia.</p>
+                <a class="text-link" href="#cardapio">Encontre seu favorito <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
             </div>
+        </section>
+    </main>
 
-            <div class="flex gap-2">
-                <img src="./assets/hamb-5.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
-
-                <div>
-                    <p class="font-bold mt-3">Hambuger Quit</p>
-                    <p class="text-sm">Pão levinho de fermentação natural de trigou. burger 160kg, queijo preto e maionese 
-                    de casa.</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 30.90</p>
-                        <button class="bg-gray-900  px-5 rounded add-to-card-btn"
-                        data-name="Hambuger Quit" data-price="30.90" 
-                        >
-                            <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
-                </div>
+    <footer class="site-footer" id="contato">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a class="brand" href="#inicio"><span class="brand-mark"><i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i></span><span>HAMBUR<em>GARIA</em></span></a>
+                <p>Feito na hora. Feito para você.</p>
             </div>
-
-            <div class="flex gap-2">
-                <img src="./assets/hamb-6.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
-
-                <div>
-                    <p class="font-bold mt-3">Hambuger da Casa</p>
-                    <p class="text-sm">Pão levinho de fermentação natural de trigou. burger 160kg, queijo preto e maionese 
-                    de casa.</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 20.90</p>
-                        <button class="bg-gray-900  px-5 rounded add-to-card-btn"
-                        data-name="Hambuger da Casa" data-price="20.90" 
-                        >
-                            <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flex gap-2">
-                <img src="./assets/hamb-7.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
-
-                <div>
-                    <p class="font-bold mt-3">Hambuger Com todos molhos</p>
-                    <p class="text-sm">Pão levinho de fermentação natural de trigou. burger 160kg, queijo preto e maionese 
-                    de casa.</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 40.90</p>
-                        <button class="bg-gray-900  px-5 rounded add-to-card-btn"
-                        data-name="Hambuger Com todos molhos" data-price="40.90" 
-                        >
-                            <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flex gap-2">
-                <img src="./assets/hamb-8.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
-
-                <div>
-                    <p class="font-bold mt-3">Hambuger vegano</p>
-                    <p class="text-sm">Pão levinho de fermentação natural de trigou. burger 160kg, queijo preto e maionese 
-                    de casa.</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 20.90</p>
-                        <button class="bg-gray-900  px-5 rounded add-to-card-btn"
-                        data-name="Hambuger vegano " data-price="20.90" 
-                        >
-                        <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-        </main>
-
-    <div  class="mx-auto max-w-7xl px-2 my-2">
-        <h2 class="text-2xl md:text-3xl  font-bold mt-9 mb-6">Bebidas</h2>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl">
-          
-            <div class="  flex gap-2">
-                <img src="./assets/refri-1.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
-
-                <div class="w-full">
-                    <p class="font-bold mt-3">Cocacola</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 10.90</p>
-                        <button class="bg-gray-900  px-5 rounded add-to-card-btn"
-                        data-name="Cocacola" data-price="10.90" 
-                        >
-                        <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flex gap-2">
-                <img src="./assets/refri-2.png" alt="amburger"
-                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"/>
-
-                <div class="w-full">
-                    <p class="font-bold mt-3">Guarana</p>
-
-                    <div class="flex items-center gap-2 justify-between mt-3">
-                        <p class="font-bold text-lg">R$ 10.90</p>
-                        <button class="bg-gray-900 px-5 rounded add-to-card-btn"
-                        data-name="Guarana" data-price="10.90" 
-                        >
-                        <i class="fa fa-cart-plus text-white"></i>
-                        </button>
-                    </div>
-                </div>
-
-            </div>
-
+            <div class="footer-detail"><h3>Visite a gente</h3><p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Rua da Dira, Zango-4</p></div>
+            <div class="footer-detail"><h3>Horário de funcionamento</h3><p><i class="fa-regular fa-clock" aria-hidden="true"></i> Todos os dias, das 8h às 22h</p></div>
+            <a class="footer-phone" href="https://wa.me/952011353" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale com a gente</a>
         </div>
-    </div>
-        
-    </div>
-
-    <div id="card-modal" class="bg-black/60 w-full h-full fixed top-0 left-0 z-{99} hidden justify-center items-center">
-        <div class="p-5 bg-white rounded-md min-w-[90%] md:min-w-[600px]">
-
-            <h2 class="text-center font-bold size-2xl mb-2">Meu carrinho</h2>
-
-            <div id="card-items" class="flex justify-between mb-3 flex-col"></div>
-
-            <p class="font-bold">Total: <span id="card-total">0.00</span></p>
-            <p class="font bold mt-4">Endereço de entrega:</p>
-            <input type="text" placeholder="Digite seu endereço completo"
-            id="address" class="w-full border-2 p-1 rounded my-1">
-            <p id="address-worn" class="bg-red-300 py-3 hidden mt-3 text-center rounded">Digite seu endereço</p>
-
-            <div class="flex items-center justify-between mt-5 w-full">
-                <button id="close" class="hover:bg-green-500 hover:text-white hover:p-2 rounded">Fechar</button>
-                <button id="check-out" class="bg-green-500 text-white px-4 py-1 rounded">Finalizar pedido</button>
-            </div>
-        </div>
-    </div>
-
-    <footer class="w-full py-2 bg-red-500 fixed bottom-0 z-40 flex items-center justify-center">
-        <button id="carrinho" class="flex  items-center gap-2 text-white font-bold">
-            (<span id="card-count">0</span>)
-            Veja seu Carrinho
-        </button>
-        <i class="fa fa-cart-plus text-white"></i>
+        <div class="footer-bottom"><span>© <span id="current-year"></span> Hamburgaria. Feito com carinho.</span><a href="#inicio">Voltar ao topo ↑</a></div>
     </footer>
-    <script src="js/script.js"></script>
+
+    <div id="card-modal" class="cart-modal" aria-hidden="true">
+        <section class="cart-dialog" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+            <div class="cart-heading">
+                <div><p class="eyebrow eyebrow-dark"><span></span> SEU PEDIDO</p><h2 id="cart-title">Meu carrinho</h2></div>
+                <button id="close" class="icon-button" aria-label="Fechar carrinho"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            </div>
+            <div id="card-items" class="cart-items"></div>
+            <div class="cart-total"><span>Total do pedido</span><strong id="card-total">R$ 0,00</strong></div>
+            <label class="address-label" for="address">Endereço de entrega</label>
+            <input type="text" placeholder="Rua, número, bairro e referência" id="address" autocomplete="street-address">
+            <p id="address-worn" class="address-warning" role="alert">Informe o endereço para continuar.</p>
+            <div class="cart-actions">
+                <button id="cancel-cart" class="text-button">Continuar comprando</button>
+                <button id="check-out" class="checkout-button"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Finalizar pedido</button>
+            </div>
+        </section>
+    </div>
+
+    <button id="carrinho" class="floating-cart" aria-label="Abrir carrinho, 0 itens">
+        <span class="cart-icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i><span id="card-count">0</span></span>
+        <span class="cart-label">Meu pedido</span>
+        <i class="fa-solid fa-arrow-right cart-arrow" aria-hidden="true"></i>
+    </button>
+    <script src="./js/script.js"></script>
 </body>
 </html>
